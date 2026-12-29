@@ -20,7 +20,7 @@ use gateway_plugin_sdk::{
 use serde::{Serialize, de::DeserializeOwned};
 use serde_json::Value;
 
-const CLIENT_VERSION: &str = "codex-proxy-plugin-candy-eval/0.1.0";
+const CLIENT_VERSION: &str = concat!("codex-proxy-plugin-candy-eval/", env!("CARGO_PKG_VERSION"));
 const STREAM_CHUNK_BYTES: u32 = 1024 * 1024;
 const PLUGIN_GROUP_RESOURCE_KEY: &str = "candy-eval-openai";
 const PLUGIN_KEY_RESOURCE_KEY: &str = "candy-eval-runner";

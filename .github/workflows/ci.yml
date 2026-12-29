@@ -45,6 +45,6 @@ jobs:
       - run: cargo test --manifest-path backend/Cargo.toml --locked
       - run: bash -n scripts/package
       - name: Install pinned package tool
-        run: cargo install --locked --git https://github.com/zyycn/codex-proxy-rs.git --rev 72215fe62a62d794a24a8d02f2d1951ce3810e5a codex-proxy-plugin-cli
+        run: cargo install --locked --git https://github.com/zyycn/codex-proxy-rs.git --rev e110812fe1b6726459ce709ec11e7cb4f59c9643 codex-proxy-plugin-cli
       - name: Build installable package
         run: bash scripts/package x86_64-unknown-linux-gnu

@@ -151,7 +151,7 @@ dependencies = [
 
 [[package]]
 name = "codex-proxy-plugin-candy-eval"
-version = "0.1.7"
+version = "0.1.8"
 dependencies = [
  "chrono",
  "chrono-tz",
@@ -319,14 +319,16 @@ dependencies = [
 [[package]]
 name = "gateway-plugin-sdk"
 version = "0.1.0"
-source = "git+https://github.com/zyycn/codex-proxy-rs.git?rev=72215fe62a62d794a24a8d02f2d1951ce3810e5a#72215fe62a62d794a24a8d02f2d1951ce3810e5a"
+source = "git+https://github.com/zyycn/codex-proxy-rs.git?rev=e110812fe1b6726459ce709ec11e7cb4f59c9643#e110812fe1b6726459ce709ec11e7cb4f59c9643"
 dependencies = [
  "base64 0.23.1",
+ "bytes",
  "semver",
  "serde",
  "serde_json",
  "thiserror",
  "tokio",
+ "tracing",
 ]
 
 [[package]]

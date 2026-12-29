@@ -63,7 +63,7 @@ jobs:
           workspaces: backend -> target
       - run: pnpm --dir frontend install --frozen-lockfile
       - name: Install pinned package tool
-        run: cargo install --locked --git https://github.com/zyycn/codex-proxy-rs.git --rev 72215fe62a62d794a24a8d02f2d1951ce3810e5a codex-proxy-plugin-cli
+        run: cargo install --locked --git https://github.com/zyycn/codex-proxy-rs.git --rev e110812fe1b6726459ce709ec11e7cb4f59c9643 codex-proxy-plugin-cli
       - name: Build installable package
         run: bash scripts/package ${{ matrix.target }}
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
